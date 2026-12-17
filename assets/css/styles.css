@@ -1,0 +1,12 @@
+/* means CSS applies to everything on my site */
+* {
+    background-color:#64acfd;
+    color: #004280;
+    font-family:'Times New Roman', Times, serif
+    line-height:1.5;
+    text-align:center
+}
+table{
+margin-left:auto;
+margin-right:auto;  
+}
